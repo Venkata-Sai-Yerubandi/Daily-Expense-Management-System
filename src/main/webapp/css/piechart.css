@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+body {
+    background:#f3f4f6;
+    font-family: Arial, sans-serif;
+    padding:30px;
+    text-align:center;
+}
+
+.chart-box {
+    background:#fff;
+    width:420px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.12);
+}
+
+.back-btn {
+    display:inline-block;
+    margin-bottom:14px;
+    background:#444;
+    color:#fff;
+    padding:10px 14px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.back-btn:hover {
+    background:#222;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
